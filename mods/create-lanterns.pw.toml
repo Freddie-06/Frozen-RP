@@ -1,0 +1,13 @@
+name = "Create: Lanterns"
+filename = "createlanterns-alpha-20.63.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6535d08fec072e86746355af273df86ef89accc8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9745147
+project-id = 1752310

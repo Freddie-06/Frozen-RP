@@ -1,0 +1,13 @@
+name = "The Lost Cities"
+filename = "lostcities-1.21-8.4.9.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/8VDCUS3b/versions/PsMVvo7c/lostcities-1.21-8.4.9.jar"
+hash-format = "sha512"
+hash = "1d90b1289dd317b3ae552bb52fddd7c8e1536b9834fb1d26cc3a051749fc1eaca980e4c57b740da6a55a851ad0396a78cf49d9409a993e159b3cdc953de634e9"
+
+[update]
+[update.modrinth]
+mod-id = "8VDCUS3b"
+version = "PsMVvo7c"

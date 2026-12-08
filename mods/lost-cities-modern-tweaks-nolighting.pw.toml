@@ -1,0 +1,13 @@
+name = "Lost Cities Modern Tweaks (Lights Off Edition)"
+filename = "lostcities-modern-tweaks-nolighting-v2.1.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/1TKZ1hFA/versions/Ksch0enR/lostcities-modern-tweaks-nolighting-v2.1.1.jar"
+hash-format = "sha512"
+hash = "94e40df71b77290a93391a76f9a9cffdc1a8ec3add93e1755c90abf909c4ee174c0be5c8d4200844fcac9ab729eec5973046b45957ec6c243f7a2f55933505f5"
+
+[update]
+[update.modrinth]
+mod-id = "1TKZ1hFA"
+version = "Ksch0enR"

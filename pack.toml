@@ -1,0 +1,13 @@
+name = "Frozen RP"
+author = "TruelySmol and Freddie_06"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "7baeefe68d740f13c8b8ce45b3b6f87c6b1748de8d9cdc9815d182c198521318"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
