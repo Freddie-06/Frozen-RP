@@ -521,6 +521,11 @@ hash = "c1e0c805d5ccd49535a6820aa8a2461a516437f90312fcadd393f928e3ce7bf2"
 metafile = true
 
 [[files]]
+file = "mods/vintage-delight-kots.pw.toml"
+hash = "38dbecb7afb612dfed8bd947ec897084c1cfcf7cdd3ff8e98c33244a6beb1d96"
+metafile = true
+
+[[files]]
 file = "mods/visuality-forge.pw.toml"
 hash = "3d907a6ec6e27ba52d9f8f062216b56aef39e586a4e673cfbb70dbe12671ec61"
 metafile = true

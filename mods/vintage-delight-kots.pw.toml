@@ -1,0 +1,13 @@
+name = "Vintage Delight - KOTS"
+filename = "vintagedelight-kots-0.3.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kyb56Y3G/versions/w8hjwAkG/vintagedelight-kots-0.3.3.jar"
+hash-format = "sha512"
+hash = "50c4e943418175c88aac74e73eda036dd30851cdbc04411705cbfe3a007eebf13ca9890d6208325237703cdd1962775c02464e8010a37883821d2b4690a45e52"
+
+[update]
+[update.modrinth]
+mod-id = "Kyb56Y3G"
+version = "w8hjwAkG"
